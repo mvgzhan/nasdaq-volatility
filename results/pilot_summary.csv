@@ -1,0 +1,2 @@
+"source_series","first_date","last_date","total_sessions","last_training_date","first_validation_date","last_validation_date","first_held_out_date","train_close_count","tree_training_rows","validation_close_count","scored_blocks","held_out_close_count","omega","alpha","beta","persistence"
+"FRED NASDAQCOM",2015-01-02,2025-12-31,2767,2020-12-31,2021-01-04,2022-12-30,2023-01-03,1512,1447,503,100,752,0.0625443747167351,0.170206980487909,0.786978184580891,0.9571851650688
